@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Student Work/TitleScreen/TitleScreen.unity
+    guid: 2515caecfa3e40a49b4068ad7bf9fb9c
+  - enabled: 1
+    path: Assets/Student Work/Game.unity
+    guid: e172b74f85014794ab31c6f9d8d33861
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: 024af655a2813ed42b888bf138f52373, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 861d5b64fe32cba49bc7b10e586e5396
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - projectilePrefab: {fileID: 8845214524220976176, guid: dd970b997361af24c93340c154d16438, type: 3}
+  - firePoint: {instanceID: 0}
+  - BowAnimator: {fileID: 4033766443356944424, guid: e76aaa74677c2ea488d7f92797528591, type: 3}
+  - Bow: {fileID: 3745014894232584181, guid: e76aaa74677c2ea488d7f92797528591, type: 3}
+  - interactedObject: {instanceID: 0}
+  - handSlot: {instanceID: 0}
+  - inventoryManager: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7035579989804622948
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2253486699000913644}
+  - component: {fileID: 9208581006707491591}
+  m_Layer: 0
+  m_Name: mapGeneration 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2253486699000913644
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7035579989804622948}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 6.60947, y: 20.44307, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9208581006707491591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7035579989804622948}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3016d9d7bfd3b3d4b96e7283c0842e81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Water: {fileID: -1353985809, guid: 40a76db6941e22f4583ce7057810d48e, type: 3}
+  Ground: {fileID: 2062069876, guid: fc93b7720af6fa74189a86f2f83e14d4, type: 3}
+  GroundTilemap: {fileID: 0}
+  WaterTilemap: {fileID: 0}
+  groundTile: {fileID: 11400000, guid: 55c95919e7303f24a80e0e206234224a, type: 2}
+  waterTile: {fileID: 11400000, guid: 4a97cb35786dc97489ca8282f7a0e917, type: 2}
+  Tree: {fileID: 0}
+  Rock: {fileID: 0}
+  enemySpawn: {fileID: 4987925208462547341, guid: 3efcf8e3760123b4a9ed41a779db071a, type: 3}
+  spawnChance: 0.01
+  ObjecteSeclection:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2512633224464386923, guid: 899f274982419734795a9b76e370124a, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 4330525354574492321, guid: d21d0893ed955614ab1b0897a762c232, type: 3}
+  - {fileID: 7298159920206459044, guid: 2418bb6161b0e9143a8262b7b2d1644a, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 7298159920206459044, guid: 2418bb6161b0e9143a8262b7b2d1644a, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2512633224464386923, guid: 899f274982419734795a9b76e370124a, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  width: 100
+  height: 100
+  scale: 0.05
+  wave:
+  - seed: 222222
+    frequency: 1
+    amplitude: 1
+  offset: {x: 0, y: 0}
+  threshold: 0.5
+  groundPrefab: {fileID: 2275471665294948297, guid: aad49bc8913758d42aafe0fff973af1c, type: 3}
+  waterPrefab: {fileID: 461440902850768639, guid: a0c7bd3f0b8a2594da4f96f9c948c913, type: 3}
